@@ -11,8 +11,8 @@
   <rect x="26" y="50" width="408" height="1" fill="#334155"/>
   <rect x="26.0" y="60" width="227.7" height="7" fill="#e34c26"><title>HTML 54.9%</title></rect>
   <rect x="253.7" y="60" width="50.3" height="7" fill="#DA5B0B"><title>Jupyter Notebook 12.1%</title></rect>
-  <rect x="304.0" y="60" width="45.3" height="7" fill="#f1e05a"><title>JavaScript 10.9%</title></rect>
-  <rect x="349.3" y="60" width="44.4" height="7" fill="#3572A5"><title>Python 10.7%</title></rect>
+  <rect x="303.9" y="60" width="45.3" height="7" fill="#f1e05a"><title>JavaScript 10.9%</title></rect>
+  <rect x="349.2" y="60" width="44.5" height="7" fill="#3572A5"><title>Python 10.7%</title></rect>
   <rect x="393.7" y="60" width="20.4" height="7" fill="#663399"><title>CSS 4.9%</title></rect>
   <rect x="414.1" y="60" width="19.9" height="7" fill="#844FBA"><title>HCL 4.8%</title></rect>
   <circle cx="31" cy="80" r="5" fill="#e34c26"/>
@@ -33,7 +33,7 @@
   <circle cx="31" cy="170" r="5" fill="#3572A5"/>
   <text x="44" y="174" fill="#94a3b8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">Python</text>
   <rect x="150" y="164" width="232" height="8" rx="4" fill="#0f172a"/>
-  <rect x="150" y="164" width="24.8" height="8" rx="4" fill="#3572A5"/>
+  <rect x="150" y="164" width="24.9" height="8" rx="4" fill="#3572A5"/>
   <text x="434" y="174" fill="#e0f2fe" text-anchor="end" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="600">10.7%</text>
   <circle cx="31" cy="200" r="5" fill="#663399"/>
   <text x="44" y="204" fill="#94a3b8" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="13">CSS</text>
